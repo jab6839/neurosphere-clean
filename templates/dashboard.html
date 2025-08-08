@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+</head>
+<body>
+    <h1>Welcome to NeuroSphere Dashboard!</h1>
+
+    <ul>
+        <li>Total Messages: {{ total_messages }}</li>
+        <li>Pending Schedules: {{ pending_schedules }}</li>
+        <li>Today’s Reminders: {{ today_reminders }}</li>
+        <li>Urgent Reminders: {{ urgent_reminders }}</li>
+    </ul>
+
+    <nav>
+        <a href="{{ url_for('messages') }}">Messages</a> |
+        <a href="{{ url_for('reminders') }}">Reminders</a> |
+        <a href="{{ url_for('calendar') }}">Calendar</a> |
+        <a href="{{ url_for('schedules') }}">Schedules</a> |
+        <a href="{{ url_for('logout') }}">Logout</a>
+    </nav>
+</body>
+</html>
+
